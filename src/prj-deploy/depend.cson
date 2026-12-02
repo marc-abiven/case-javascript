@@ -1,0 +1,13 @@
+obj
+ install
+  upload
+ end
+ upgrade
+  port-open
+ end
+ upload
+  detach
+  kill
+  server-merlin
+ end
+end
